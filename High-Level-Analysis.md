@@ -1,10 +1,10 @@
 # High-Level Context Diagram
 
-***
+<p align="center">
 <img src="https://github.com/gcivil-nyu-org/INET-Wednesday-Spring2023-Team-3/blob/develop/wiki/High%20Level%20Context%20Diagram.png" width="839" height="884">
+</p><br>
 
 # User Personas
-***
 
 ## Administration 
 Administration's role is to help with verification of registration email addresses as well as assist users with any difficulties using the application such as regaining access to an account due to a forgotten password. The administrators will also monitor the site for poor behaviour and inappropriate comments/content in order to provide a pleasant environment for all NYU students using the application.  
@@ -13,7 +13,7 @@ Administration's role is to help with verification of registration email address
 In our application, Students and Alumni have the ability to create an account using their NYU email address and join the NYU Interview Prep community. In the community, the students and alumni have the ability to connect with other users, prepare for interviews by answering frequently asked questions, reading other students/alumni experiences, and posting their own mock interviews for review. Additionally, students/alumni can find reviews and ratings of companies from other users based on work experience. 
 
 ## Recruiter/Hiring Manager
-The recruiting/hiring manager will be able to use this application as a means of connecting with potential candidates for jobs. They will be able to search for candidates based on job preferences and view their posted interview content to perform an initial vetting of a candidate.  The application will provide a smoother/easier process of finding good candidates for the job they are looking to fill. 
+The recruiting/hiring manager will be able to use this application as a means of connecting with potential candidates for jobs. They will be able to search for candidates based on job preferences and view their posted interview content to perform an initial vetting of a candidate.  The application will provide a smoother/easier process of finding good candidates for the job they are looking to fill.<br>
 
 # Epics
 ## Connecting with other users (Students/Alumni and Hiring Managers/Recruiters)
